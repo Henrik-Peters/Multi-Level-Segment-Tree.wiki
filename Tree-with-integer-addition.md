@@ -12,4 +12,4 @@ val tree: SegmentTree[Int] = SegmentTree.fromSequence(data, IntegerAddition)
 tree.dumpTree("sumtree-example")
 ```
 This snippet will produce this dump (legend was added for better readability):
-
+[[/images/sumtree-example.png|Sumtree-Example]]
